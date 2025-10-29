@@ -1,0 +1,54 @@
+{
+  "relay": [
+    {
+      "emotion": "1",
+      "response": "2",
+      "time": "Thu Oct 23 2025 14:36:47 GMT+0800 (China Standard Time)"
+    },
+    {
+      "emotion": "3",
+      "response": "4",
+      "time": "Thu Oct 23 2025 14:39:21 GMT+0800 (China Standard Time)"
+    },
+    {
+      "emotion": "5",
+      "response": "6",
+      "time": "Thu Oct 23 2025 14:39:38 GMT+0800 (China Standard Time)"
+    },
+    {
+      "emotion": "7",
+      "response": "8",
+      "time": "Thu Oct 23 2025 14:41:03 GMT+0800 (China Standard Time)"
+    },
+    {
+      "emotion": "9",
+      "response": "10",
+      "time": "Thu Oct 23 2025 14:53:47 GMT+0800 (China Standard Time)"
+    },
+    {
+      "emotion": "9",
+      "response": "10",
+      "time": "Thu Oct 23 2025 14:53:59 GMT+0800 (China Standard Time)"
+    },
+    {
+      "emotion": "11",
+      "response": "12",
+      "time": "Thu Oct 23 2025 15:30:21 GMT+0800 (China Standard Time)"
+    },
+    {
+      "emotion": "11",
+      "response": "12",
+      "time": "Thu Oct 23 2025 15:30:30 GMT+0800 (China Standard Time)"
+    },
+    {
+      "emotion": "13",
+      "response": "14",
+      "time": "Thu Oct 23 2025 15:38:39 GMT+0800 (China Standard Time)"
+    },
+    {
+      "emotion": "15",
+      "response": "16",
+      "time": "Thu Oct 23 2025 15:56:50 GMT+0800 (China Standard Time)"
+    }
+  ]
+}
